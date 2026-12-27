@@ -1,0 +1,1560 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "56582505-4c0d-46ac-98e3-b487b2a46531",
+  "stimulus": {
+    "stimulus_id": "4",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-28T04:37:30+00:00",
+    "modified_at": "2026-10-28T06:55:50+00:00",
+    "annotator": "",
+    "revision": 32
+  },
+  "image": {
+    "file": "4.png",
+    "width": 848,
+    "height": 1230,
+    "id": "a9c219eb-dbef-579a-988b-5a394e08e17b",
+    "sha256": "bf3ff49ffa8e0a3205288851f67b213c769a01d2505ed6d066adc892d57b5cbe"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "right",
+      "id": "6c93e131-4cba-4c6d-b385-19197a2472b7",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          717.13,
+          355.8
+        ],
+        [
+          716.81,
+          1199.36
+        ],
+        [
+          754.13,
+          1199.36
+        ],
+        [
+          751.8,
+          1161.67
+        ],
+        [
+          740.13,
+          1128.67
+        ],
+        [
+          749.47,
+          1109.82
+        ],
+        [
+          777.47,
+          1088.62
+        ],
+        [
+          784.47,
+          1057.99
+        ],
+        [
+          805.46,
+          1029.71
+        ],
+        [
+          824.13,
+          980.23
+        ],
+        [
+          812.45,
+          951.95
+        ],
+        [
+          798.46,
+          937.82
+        ],
+        [
+          821.79,
+          883.62
+        ],
+        [
+          845.12,
+          808.22
+        ],
+        [
+          842.79,
+          763.44
+        ],
+        [
+          828.79,
+          737.53
+        ],
+        [
+          814.79,
+          723.39
+        ],
+        [
+          810.12,
+          657.41
+        ],
+        [
+          775.13,
+          643.28
+        ],
+        [
+          777.47,
+          572.59
+        ],
+        [
+          751.8,
+          485.41
+        ],
+        [
+          759.52,
+          374.65
+        ]
+      ]
+    },
+    {
+      "name": "left",
+      "id": "52b7c048-f11a-4cb8-9df5-c3a65a71239c",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          76.71,
+          1189.94
+        ],
+        [
+          81.42,
+          497.18
+        ],
+        [
+          53.17,
+          504.25
+        ],
+        [
+          17.85,
+          537.24
+        ],
+        [
+          29.62,
+          598.5
+        ],
+        [
+          39.04,
+          647.99
+        ],
+        [
+          27.27,
+          678.62
+        ],
+        [
+          29.62,
+          713.97
+        ],
+        [
+          29.62,
+          749.31
+        ],
+        [
+          22.56,
+          782.3
+        ],
+        [
+          15.5,
+          860.06
+        ],
+        [
+          6.08,
+          930.75
+        ],
+        [
+          15.5,
+          1008.51
+        ],
+        [
+          15.5,
+          1081.55
+        ],
+        [
+          29.62,
+          1171.09
+        ]
+      ]
+    },
+    {
+      "name": "big-up",
+      "id": "4a86a7df-8b10-4f1e-bd47-3a953180e710",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          170.89,
+          214.43
+        ],
+        [
+          429.83,
+          212.07
+        ],
+        [
+          408.83,
+          167.3
+        ],
+        [
+          383.17,
+          174.36
+        ],
+        [
+          362.17,
+          160.23
+        ],
+        [
+          343.51,
+          113.1
+        ],
+        [
+          320.18,
+          141.38
+        ],
+        [
+          296.85,
+          117.82
+        ],
+        [
+          316.87,
+          63.62
+        ],
+        [
+          336.51,
+          28.28
+        ],
+        [
+          308.52,
+          7.07
+        ],
+        [
+          248.59,
+          18.85
+        ],
+        [
+          217.98,
+          32.99
+        ],
+        [
+          185.02,
+          21.21
+        ],
+        [
+          159.12,
+          63.62
+        ],
+        [
+          156.77,
+          96.61
+        ],
+        [
+          152.06,
+          131.95
+        ],
+        [
+          152.06,
+          181.44
+        ]
+      ]
+    },
+    {
+      "name": "small-up",
+      "id": "ffd2ef83-dd18-472c-b91f-bbfb09ff7d94",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          519.36,
+          216.78
+        ],
+        [
+          644.14,
+          216.78
+        ],
+        [
+          622.95,
+          169.65
+        ],
+        [
+          606.98,
+          126.31
+        ],
+        [
+          540.55,
+          148.45
+        ]
+      ]
+    },
+    {
+      "name": "right-up",
+      "id": "94faf2c7-2256-4ffb-8090-4a46d32c0dab",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 399.28,
+      "y": 219.14,
+      "width": 303.73,
+      "height": 110.75
+    },
+    {
+      "name": "left-up",
+      "id": "0ccc9434-9eb5-44f0-89f1-2bff1e9f739f",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 79.07,
+      "y": 223.85,
+      "width": 299.02,
+      "height": 56.56
+    },
+    {
+      "name": "left-down",
+      "id": "bc617cfa-a0a4-4d20-9de3-dd880c01bd7a",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 72.01,
+      "y": 1147.53,
+      "width": 306.08,
+      "height": 47.13
+    },
+    {
+      "name": "right-down",
+      "id": "9616b94f-abba-47d9-9e45-7eae88bdd5a1",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 396.93,
+      "y": 1140.46,
+      "width": 317.55,
+      "height": 58.91
+    },
+    {
+      "name": "The sky",
+      "id": "f4a06637-6e33-4146-b47d-6bb5ff5994d0",
+      "category": "The sky",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          707.72,
+          334.6
+        ],
+        [
+          705.36,
+          388.79
+        ],
+        [
+          679.46,
+          391.15
+        ],
+        [
+          630.02,
+          393.51
+        ],
+        [
+          639.64,
+          477.37
+        ],
+        [
+          632.33,
+          521.65
+        ],
+        [
+          581.19,
+          524.11
+        ],
+        [
+          520.31,
+          524.11
+        ],
+        [
+          491.07,
+          565.92
+        ],
+        [
+          481.33,
+          521.65
+        ],
+        [
+          486.2,
+          447.85
+        ],
+        [
+          432.63,
+          428.18
+        ],
+        [
+          396.09,
+          371.61
+        ],
+        [
+          332.77,
+          408.5
+        ],
+        [
+          315.71,
+          450.31
+        ],
+        [
+          298.66,
+          467.54
+        ],
+        [
+          284.06,
+          494.59
+        ],
+        [
+          284.06,
+          538.87
+        ],
+        [
+          296.23,
+          590.52
+        ],
+        [
+          264.58,
+          607.75
+        ],
+        [
+          254.83,
+          570.84
+        ],
+        [
+          258.01,
+          504.25
+        ],
+        [
+          223.16,
+          531.49
+        ],
+        [
+          208.55,
+          558.55
+        ],
+        [
+          169.59,
+          553.63
+        ],
+        [
+          150.1,
+          506.89
+        ],
+        [
+          162.28,
+          487.21
+        ],
+        [
+          210.99,
+          457.7
+        ],
+        [
+          220.74,
+          418.34
+        ],
+        [
+          257.27,
+          393.74
+        ],
+        [
+          267.01,
+          366.69
+        ],
+        [
+          281.62,
+          315.03
+        ],
+        [
+          288.93,
+          283.05
+        ],
+        [
+          393.65,
+          280.59
+        ],
+        [
+          393.65,
+          329.79
+        ]
+      ]
+    },
+    {
+      "name": "right-human",
+      "id": "44e67858-5cb1-4ac8-8fdb-645bc0779985",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          611.18,
+          605.57
+        ],
+        [
+          618.25,
+          706.89
+        ],
+        [
+          615.89,
+          796.44
+        ],
+        [
+          610.41,
+          862.41
+        ],
+        [
+          596.4,
+          909.54
+        ],
+        [
+          563.75,
+          947.24
+        ],
+        [
+          545.08,
+          970.8
+        ],
+        [
+          510.08,
+          1001.44
+        ],
+        [
+          484.42,
+          1043.85
+        ],
+        [
+          477.42,
+          1093.34
+        ],
+        [
+          526.41,
+          1081.56
+        ],
+        [
+          575.41,
+          1062.7
+        ],
+        [
+          633.74,
+          1039.14
+        ],
+        [
+          671.06,
+          1020.28
+        ],
+        [
+          694.4,
+          942.53
+        ],
+        [
+          699.06,
+          845.92
+        ],
+        [
+          694.4,
+          808.22
+        ],
+        [
+          693.59,
+          728.1
+        ],
+        [
+          662.98,
+          650.34
+        ]
+      ]
+    },
+    {
+      "name": "left-human",
+      "id": "12c9ceb9-3584-493b-884a-43e723ef841c",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          304.77,
+          1090.98
+        ],
+        [
+          304.77,
+          1015.57
+        ],
+        [
+          262.77,
+          984.94
+        ],
+        [
+          241.78,
+          944.89
+        ],
+        [
+          204.45,
+          904.83
+        ],
+        [
+          185.78,
+          843.56
+        ],
+        [
+          171.78,
+          794.08
+        ],
+        [
+          153.12,
+          751.66
+        ],
+        [
+          153.12,
+          721.03
+        ],
+        [
+          127.45,
+          664.49
+        ],
+        [
+          101.79,
+          690.41
+        ],
+        [
+          101.79,
+          758.74
+        ],
+        [
+          97.12,
+          824.72
+        ],
+        [
+          106.46,
+          907.18
+        ],
+        [
+          129.79,
+          980.23
+        ],
+        [
+          160.12,
+          1069.77
+        ],
+        [
+          227.78,
+          1107.47
+        ]
+      ]
+    },
+    {
+      "name": "2",
+      "id": "f0908018-bb12-4cc0-aed9-d778906e969d",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 163.83,
+      "y": 285.11,
+      "width": 51.8,
+      "height": 54.2
+    },
+    {
+      "name": "3",
+      "id": "69e51268-51ae-4ea0-b360-0fb3cd563a4b",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 107.32,
+      "y": 313.39,
+      "width": 51.8,
+      "height": 47.13
+    },
+    {
+      "name": "4",
+      "id": "1c5a0928-5136-4806-9d94-23d71582e4e1",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 88.73,
+      "y": 362.87,
+      "width": 23.33,
+      "height": 32.99
+    },
+    {
+      "name": "5",
+      "id": "ed0fc680-68e1-49c4-bd88-6efaa12e08c0",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 634.73,
+      "y": 400.57,
+      "width": 77.7,
+      "height": 89.54
+    },
+    {
+      "name": "8k",
+      "id": "7133d200-22d9-4a1c-b411-f22c5e2b14ff",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 385.69,
+      "y": 540.76,
+      "width": 44.33,
+      "height": 49.49
+    },
+    {
+      "name": "9l",
+      "id": "8324fbcb-bec3-468f-b83c-b4d55fac80ff",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 226.84,
+      "y": 521.25,
+      "width": 32.67,
+      "height": 37.7
+    },
+    {
+      "name": "10r",
+      "id": "f62b558c-b6b5-4ba4-92dc-10104dd0dd1a",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 535.68,
+      "y": 587.13,
+      "width": 41.99,
+      "height": 49.49
+    },
+    {
+      "name": "11",
+      "id": "c24a4c3e-3eca-473f-8363-045e74b39a3c",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 574.49,
+      "y": 1060.34,
+      "width": 34.99,
+      "height": 30.64
+    },
+    {
+      "name": "12",
+      "id": "fffc6f29-d776-4002-a472-efca52972542",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 129.31,
+      "y": 1070.81,
+      "width": 32.67,
+      "height": 30.64
+    },
+    {
+      "name": "The human3",
+      "id": "129a8dc2-ccdb-4df2-bd6d-c14e79b91378",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          192.08,
+          855.35
+        ],
+        [
+          206.21,
+          765.81
+        ],
+        [
+          234.47,
+          711.61
+        ],
+        [
+          290.97,
+          692.76
+        ],
+        [
+          293.33,
+          777.59
+        ],
+        [
+          267.43,
+          850.63
+        ]
+      ]
+    },
+    {
+      "name": "1-1",
+      "id": "16e94ac1-0c67-426f-9d52-5cfec5714ec4",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 449.66,
+      "y": 847.22,
+      "width": 94.18,
+      "height": 87.18
+    },
+    {
+      "name": "1-2",
+      "id": "9212157b-1e58-4072-97cb-b2634dcd2432",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 387.82,
+      "y": 902.47,
+      "width": 37.32,
+      "height": 82.47
+    },
+    {
+      "name": "1-3",
+      "id": "d27b70d2-5d18-4790-8a88-0bc5a525d598",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 423.76,
+      "y": 961.38,
+      "width": 37.32,
+      "height": 77.76
+    },
+    {
+      "name": "1-4",
+      "id": "2bbea04c-7be9-401b-ac4d-849658a0874c",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 307.09,
+      "y": 946.34,
+      "width": 67.66,
+      "height": 49.49
+    },
+    {
+      "name": "1-5",
+      "id": "ccc4fa08-e08e-4562-bd6f-668f93193df6",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 363.96,
+      "y": 1036.78,
+      "width": 77.7,
+      "height": 51.84
+    },
+    {
+      "name": "1-6",
+      "id": "b0f9eae6-7141-49c0-b413-bf8f64173da3",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 293.56,
+      "y": 1067.41,
+      "width": 65.32,
+      "height": 63.62
+    },
+    {
+      "name": "1-7",
+      "id": "997a33e7-88d4-453f-a6f3-46017b43d721",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 199.15,
+      "y": 1091.04,
+      "width": 108.89,
+      "height": 51.78
+    },
+    {
+      "name": "1-8",
+      "id": "ed4f1249-46cc-41b2-b679-e107b42225de",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 474.62,
+      "y": 1060.35,
+      "width": 105.95,
+      "height": 73.04
+    },
+    {
+      "name": "1-9",
+      "id": "f829b641-4fca-4256-a8d8-26fa1f15625b",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 74.36,
+      "y": 999.08,
+      "width": 66.17,
+      "height": 77.76
+    },
+    {
+      "name": "The human- k",
+      "id": "165cfeec-0d03-4f59-93a6-de8d85cfb2c6",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          368.63,
+          574.94
+        ],
+        [
+          355.83,
+          600.82
+        ],
+        [
+          341.71,
+          647.94
+        ],
+        [
+          355.83,
+          669.15
+        ],
+        [
+          405.28,
+          673.86
+        ],
+        [
+          445.3,
+          669.15
+        ],
+        [
+          445.3,
+          638.51
+        ],
+        [
+          441.67,
+          584.37
+        ],
+        [
+          427.53,
+          539.6
+        ],
+        [
+          399.26,
+          539.6
+        ],
+        [
+          378.05,
+          556.09
+        ]
+      ]
+    },
+    {
+      "name": "The human-left",
+      "id": "5d9de53e-9256-459e-9e99-661e5426a0ad",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          232.11,
+          508.96
+        ],
+        [
+          208.56,
+          563.16
+        ],
+        [
+          208.56,
+          600.86
+        ],
+        [
+          201.5,
+          640.92
+        ],
+        [
+          208.56,
+          683.33
+        ],
+        [
+          248.59,
+          685.69
+        ],
+        [
+          250.94,
+          615.0
+        ],
+        [
+          267.43,
+          506.61
+        ]
+      ]
+    },
+    {
+      "name": "The human-right",
+      "id": "8c122ac7-88da-4822-83c7-5639b838eb91",
+      "category": "The human",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          509.94,
+          697.47
+        ],
+        [
+          573.51,
+          699.83
+        ],
+        [
+          582.93,
+          664.49
+        ],
+        [
+          573.51,
+          572.59
+        ],
+        [
+          547.61,
+          558.45
+        ],
+        [
+          524.06,
+          596.15
+        ],
+        [
+          517.0,
+          643.28
+        ]
+      ]
+    },
+    {
+      "name": "around",
+      "id": "0c9561a4-58de-4b8f-bb3b-28a795bbaf24",
+      "category": "around",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          839.57,
+          1222.93
+        ],
+        [
+          839.57,
+          1222.93
+        ],
+        [
+          844.27,
+          4.71
+        ],
+        [
+          1.37,
+          4.71
+        ],
+        [
+          3.73,
+          1230.0
+        ],
+        [
+          811.31,
+          1227.64
+        ],
+        [
+          726.55,
+          1222.93
+        ],
+        [
+          707.72,
+          1211.15
+        ],
+        [
+          67.29,
+          1204.08
+        ],
+        [
+          67.29,
+          1187.59
+        ],
+        [
+          24.92,
+          1173.45
+        ],
+        [
+          20.21,
+          1095.69
+        ],
+        [
+          15.5,
+          1006.15
+        ],
+        [
+          6.08,
+          930.75
+        ],
+        [
+          15.5,
+          836.49
+        ],
+        [
+          24.92,
+          756.38
+        ],
+        [
+          31.98,
+          678.62
+        ],
+        [
+          41.4,
+          645.63
+        ],
+        [
+          20.21,
+          541.95
+        ],
+        [
+          60.23,
+          499.54
+        ],
+        [
+          69.65,
+          494.83
+        ],
+        [
+          69.65,
+          209.71
+        ],
+        [
+          168.54,
+          209.71
+        ],
+        [
+          149.7,
+          183.79
+        ],
+        [
+          156.77,
+          103.68
+        ],
+        [
+          154.41,
+          61.27
+        ],
+        [
+          182.67,
+          25.92
+        ],
+        [
+          206.21,
+          35.34
+        ],
+        [
+          274.49,
+          14.14
+        ],
+        [
+          302.74,
+          9.43
+        ],
+        [
+          333.35,
+          25.92
+        ],
+        [
+          295.68,
+          113.1
+        ],
+        [
+          321.58,
+          136.66
+        ],
+        [
+          340.41,
+          115.46
+        ],
+        [
+          366.32,
+          169.65
+        ],
+        [
+          406.34,
+          160.23
+        ],
+        [
+          427.53,
+          216.78
+        ],
+        [
+          514.65,
+          216.78
+        ],
+        [
+          535.84,
+          153.16
+        ],
+        [
+          606.47,
+          127.24
+        ],
+        [
+          639.44,
+          214.43
+        ],
+        [
+          712.42,
+          214.43
+        ],
+        [
+          717.13,
+          351.09
+        ],
+        [
+          761.87,
+          369.94
+        ],
+        [
+          752.45,
+          480.69
+        ],
+        [
+          773.64,
+          572.59
+        ],
+        [
+          780.71,
+          643.28
+        ],
+        [
+          811.31,
+          659.77
+        ],
+        [
+          816.02,
+          728.1
+        ],
+        [
+          837.21,
+          770.52
+        ],
+        [
+          830.15,
+          848.27
+        ],
+        [
+          813.67,
+          923.68
+        ],
+        [
+          806.6,
+          933.1
+        ],
+        [
+          823.08,
+          987.3
+        ],
+        [
+          804.25,
+          1041.5
+        ],
+        [
+          785.41,
+          1072.13
+        ],
+        [
+          768.93,
+          1107.47
+        ],
+        [
+          745.39,
+          1131.03
+        ],
+        [
+          747.74,
+          1173.45
+        ],
+        [
+          747.74,
+          1201.72
+        ],
+        [
+          714.78,
+          1211.15
+        ]
+      ]
+    },
+    {
+      "name": "perspective",
+      "id": "b6f5c3a1-8b57-4920-a692-c795de1f4852",
+      "category": "perspective",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          316.79,
+          728.1
+        ],
+        [
+          307.36,
+          647.99
+        ],
+        [
+          300.29,
+          593.79
+        ],
+        [
+          293.22,
+          504.25
+        ],
+        [
+          328.57,
+          461.84
+        ],
+        [
+          373.34,
+          431.21
+        ],
+        [
+          418.11,
+          435.92
+        ],
+        [
+          465.24,
+          450.06
+        ],
+        [
+          479.37,
+          485.4
+        ],
+        [
+          493.51,
+          549.02
+        ],
+        [
+          507.65,
+          589.08
+        ],
+        [
+          507.65,
+          673.91
+        ],
+        [
+          479.37,
+          808.22
+        ],
+        [
+          401.61,
+          810.57
+        ],
+        [
+          345.06,
+          801.15
+        ]
+      ]
+    }
+  ]
+}

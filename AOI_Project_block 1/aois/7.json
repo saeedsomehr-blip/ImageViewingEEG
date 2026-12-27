@@ -1,0 +1,927 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "ed3f5b66-c5fb-4d70-8104-d2342f7e3d25",
+  "stimulus": {
+    "stimulus_id": "7",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-27T05:03:29+00:00",
+    "modified_at": "2026-10-27T10:47:00+00:00",
+    "annotator": "",
+    "revision": 134
+  },
+  "image": {
+    "file": "7.jpg",
+    "width": 696,
+    "height": 1080,
+    "id": "548f4b10-70e1-5af9-95aa-0c54074afb5c",
+    "sha256": "20bdfe9a4b42000929319d07534a7be2421c67b5e1d9765bf52173315f3fd208"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "horizonta-up",
+      "id": "6eb96ef4-7b83-45cd-aabc-12ff078b0817",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 36.62,
+      "y": 47.59,
+      "width": 626.9,
+      "height": 37.24
+    },
+    {
+      "name": "horizontal2down",
+      "id": "07a0115b-e84c-465a-9774-dc290779cea9",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 92.48,
+      "y": 889.66,
+      "width": 531.72,
+      "height": 31.03
+    },
+    {
+      "name": "horizontal1down",
+      "id": "f375fca3-6d92-4aa9-bfd8-0fd2f3db28e7",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 92.48,
+      "y": 1001.38,
+      "width": 525.52,
+      "height": 35.17
+    },
+    {
+      "name": "horizontal small left",
+      "id": "b8f3e2f5-8f71-4af8-9997-e60a0600b0d6",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 40.76,
+      "y": 182.07,
+      "width": 88.97,
+      "height": 33.1
+    },
+    {
+      "name": "horizontal small right",
+      "id": "9b114bf6-ab48-43e7-96c2-ad1b19032ba0",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 570.41,
+      "y": 177.93,
+      "width": 93.1,
+      "height": 35.17
+    },
+    {
+      "name": "vertical big right",
+      "id": "981feab0-e608-4caf-854b-aa94ceb0e553",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 568.34,
+      "y": 268.97,
+      "width": 84.83,
+      "height": 546.21
+    },
+    {
+      "name": "vertical big left",
+      "id": "54bdef3e-9bcd-4667-a5b7-c3fcd9396403",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 42.83,
+      "y": 277.24,
+      "width": 91.03,
+      "height": 537.93
+    },
+    {
+      "name": "vertical small left",
+      "id": "5a1f8f39-2c4b-4468-ac52-396b8ffd020e",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 133.86,
+      "y": 182.07,
+      "width": 45.52,
+      "height": 693.1
+    },
+    {
+      "name": "vertical small right",
+      "id": "774e7a13-381c-4e99-b16f-43c577998e4f",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 526.97,
+      "y": 180.0,
+      "width": 33.1,
+      "height": 697.24
+    },
+    {
+      "name": "vertical small1",
+      "id": "e79d4388-4c7e-4a9f-8b9f-1eccf92e22cc",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 36.62,
+      "y": 84.83,
+      "width": 35.17,
+      "height": 95.17
+    },
+    {
+      "name": "vertical small 2",
+      "id": "35c082db-c8e0-4523-88d0-2a1f346384cb",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 630.41,
+      "y": 86.9,
+      "width": 35.17,
+      "height": 84.83
+    },
+    {
+      "name": "vertical small 3",
+      "id": "897a4e0f-83d0-4ae1-99a5-dd01ba2ea973",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 98.69,
+      "y": 920.69,
+      "width": 33.1,
+      "height": 80.69
+    },
+    {
+      "name": "vertical small4",
+      "id": "c45b87e8-c72d-47fa-aa52-e3073a773848",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 582.83,
+      "y": 918.62,
+      "width": 35.17,
+      "height": 82.76
+    },
+    {
+      "name": "vertical small 5",
+      "id": "27727b63-40b8-4328-ab0d-e03de4bc7269",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 46.97,
+      "y": 891.72,
+      "width": 35.17,
+      "height": 140.69
+    },
+    {
+      "name": "vertical small 6",
+      "id": "a7022067-f83d-46a6-9def-d6a8d91cbec4",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 620.07,
+      "y": 887.59,
+      "width": 31.03,
+      "height": 151.03
+    },
+    {
+      "name": "diagonal -up1",
+      "id": "f9d0b1ee-b955-45a6-aca0-83e26101ae6b",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          65.59,
+          134.48
+        ],
+        [
+          119.38,
+          93.1
+        ],
+        [
+          162.83,
+          134.48
+        ],
+        [
+          106.97,
+          184.14
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -up2",
+      "id": "6a1f43cc-602d-4edc-8d57-bab29d9461f5",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          160.76,
+          128.28
+        ],
+        [
+          212.48,
+          84.83
+        ],
+        [
+          253.86,
+          132.41
+        ],
+        [
+          200.07,
+          184.14
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -up3",
+      "id": "b9106ad8-791a-44c7-81f6-19e314a656c1",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          260.07,
+          130.34
+        ],
+        [
+          297.31,
+          93.1
+        ],
+        [
+          346.97,
+          132.41
+        ],
+        [
+          293.17,
+          173.79
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -up4",
+      "id": "5cb60cd3-0721-47c4-9d4d-2e16db89a104",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          342.83,
+          130.34
+        ],
+        [
+          392.48,
+          86.9
+        ],
+        [
+          435.93,
+          124.14
+        ],
+        [
+          378.0,
+          175.86
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -up5",
+      "id": "88615bc0-ad09-40a3-9449-ce2ff7cd11b3",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          435.93,
+          126.21
+        ],
+        [
+          487.66,
+          84.83
+        ],
+        [
+          535.24,
+          124.14
+        ],
+        [
+          475.24,
+          177.93
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -up6",
+      "id": "f155efe4-38bb-4588-99d1-1da2e9d82be6",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          533.17,
+          126.21
+        ],
+        [
+          582.83,
+          78.62
+        ],
+        [
+          628.34,
+          120.0
+        ],
+        [
+          570.41,
+          175.86
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down1",
+      "id": "81719c90-efc6-4f29-b95b-ef41b97771b2",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          131.79,
+          982.76
+        ],
+        [
+          177.31,
+          920.69
+        ],
+        [
+          202.14,
+          945.52
+        ],
+        [
+          152.48,
+          999.31
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down2",
+      "id": "de8a1485-0122-4e8a-be47-6e88c42f7e37",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          200.07,
+          941.38
+        ],
+        [
+          214.55,
+          924.83
+        ],
+        [
+          278.69,
+          982.76
+        ],
+        [
+          251.79,
+          995.17
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down3",
+      "id": "b2853c81-0b65-4c91-97f5-f7e41f2c9353",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          274.55,
+          976.55
+        ],
+        [
+          326.28,
+          922.76
+        ],
+        [
+          351.1,
+          941.38
+        ],
+        [
+          297.31,
+          995.17
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down4",
+      "id": "96adcd95-4bac-4576-ad9a-935b0585db31",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          351.1,
+          941.38
+        ],
+        [
+          373.86,
+          924.83
+        ],
+        [
+          431.79,
+          978.62
+        ],
+        [
+          406.97,
+          995.17
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down5",
+      "id": "6e75e5eb-7e77-426b-8805-4996e3632fe0",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          427.66,
+          982.76
+        ],
+        [
+          477.31,
+          918.62
+        ],
+        [
+          502.14,
+          945.52
+        ],
+        [
+          454.55,
+          993.1
+        ]
+      ]
+    },
+    {
+      "name": "diagonal -down6",
+      "id": "1c3ef3fd-f038-4b06-8c22-d5aa2387f1a2",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          500.07,
+          941.38
+        ],
+        [
+          522.83,
+          918.62
+        ],
+        [
+          586.97,
+          978.62
+        ],
+        [
+          560.07,
+          997.24
+        ]
+      ]
+    },
+    {
+      "name": "The human face",
+      "id": "fb987315-d38b-4029-9dfb-df9d7290564b",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          276.62,
+          376.55
+        ],
+        [
+          301.45,
+          351.72
+        ],
+        [
+          305.59,
+          333.1
+        ],
+        [
+          301.45,
+          295.86
+        ],
+        [
+          336.62,
+          275.17
+        ],
+        [
+          361.45,
+          283.45
+        ],
+        [
+          380.07,
+          306.21
+        ],
+        [
+          423.52,
+          314.48
+        ],
+        [
+          435.93,
+          333.1
+        ],
+        [
+          423.52,
+          349.66
+        ],
+        [
+          427.66,
+          380.69
+        ],
+        [
+          421.45,
+          399.31
+        ],
+        [
+          396.62,
+          409.66
+        ],
+        [
+          357.31,
+          424.14
+        ],
+        [
+          328.34,
+          424.14
+        ],
+        [
+          309.72,
+          411.72
+        ],
+        [
+          295.24,
+          401.38
+        ]
+      ]
+    },
+    {
+      "name": "The human body",
+      "id": "4e3cd37e-25bb-4dfa-b933-4eba5487ff9a",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          404.9,
+          407.59
+        ],
+        [
+          423.52,
+          444.83
+        ],
+        [
+          415.24,
+          500.69
+        ],
+        [
+          402.83,
+          548.28
+        ],
+        [
+          415.24,
+          587.59
+        ],
+        [
+          431.79,
+          631.03
+        ],
+        [
+          435.93,
+          695.17
+        ],
+        [
+          479.38,
+          703.45
+        ],
+        [
+          500.07,
+          755.17
+        ],
+        [
+          464.9,
+          757.24
+        ],
+        [
+          450.41,
+          784.14
+        ],
+        [
+          429.72,
+          815.17
+        ],
+        [
+          390.41,
+          825.52
+        ],
+        [
+          380.07,
+          825.52
+        ],
+        [
+          336.62,
+          829.66
+        ],
+        [
+          295.24,
+          829.66
+        ],
+        [
+          266.28,
+          811.03
+        ],
+        [
+          289.03,
+          784.14
+        ],
+        [
+          307.66,
+          773.79
+        ],
+        [
+          297.31,
+          639.31
+        ],
+        [
+          289.03,
+          624.83
+        ],
+        [
+          235.24,
+          614.48
+        ],
+        [
+          189.72,
+          608.28
+        ],
+        [
+          183.52,
+          583.45
+        ],
+        [
+          212.48,
+          537.93
+        ],
+        [
+          239.38,
+          523.45
+        ],
+        [
+          284.9,
+          519.31
+        ],
+        [
+          305.59,
+          475.86
+        ],
+        [
+          318.0,
+          428.28
+        ]
+      ]
+    },
+    {
+      "name": "signature",
+      "id": "a0b91a2b-a6b1-4231-a857-63121345ea24",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          179.38,
+          688.97
+        ],
+        [
+          214.55,
+          684.83
+        ],
+        [
+          249.72,
+          691.03
+        ],
+        [
+          270.41,
+          715.86
+        ],
+        [
+          274.55,
+          753.1
+        ],
+        [
+          270.41,
+          773.79
+        ],
+        [
+          237.31,
+          777.93
+        ],
+        [
+          193.86,
+          775.86
+        ],
+        [
+          183.52,
+          767.59
+        ]
+      ]
+    }
+  ]
+}

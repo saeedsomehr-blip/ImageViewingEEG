@@ -1,0 +1,350 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "8f18db63-0544-4cbb-8f49-0eac6ec9287c",
+  "stimulus": {
+    "stimulus_id": "7",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-28T10:34:48+00:00",
+    "modified_at": "2026-11-01T05:37:31+00:00",
+    "annotator": "",
+    "revision": 28
+  },
+  "image": {
+    "file": "7.jpg",
+    "width": 960,
+    "height": 791,
+    "id": "617e43ff-6cca-5074-9318-ef0cb81e59c7",
+    "sha256": "d82744c2ab933a350ff7fd445bba91325e4a6c370d463b1d67b4136ef702c101"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "body",
+      "id": "de14f26d-3161-4948-86f9-6dcbe891c6f5",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          800.49,
+          318.22
+        ],
+        [
+          830.8,
+          328.83
+        ],
+        [
+          876.26,
+          339.43
+        ],
+        [
+          933.84,
+          427.32
+        ],
+        [
+          912.63,
+          475.81
+        ],
+        [
+          959.6,
+          542.49
+        ],
+        [
+          955.05,
+          650.07
+        ],
+        [
+          933.84,
+          603.1
+        ],
+        [
+          786.85,
+          544.0
+        ],
+        [
+          762.61,
+          547.03
+        ],
+        [
+          738.36,
+          563.7
+        ],
+        [
+          709.57,
+          536.43
+        ],
+        [
+          691.39,
+          498.54
+        ],
+        [
+          708.06,
+          421.26
+        ],
+        [
+          747.45,
+          371.25
+        ],
+        [
+          771.7,
+          342.46
+        ]
+      ]
+    },
+    {
+      "name": "face",
+      "id": "4343a715-6d5a-43e0-95e8-8ca87ae5dbb5",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          806.55,
+          313.67
+        ],
+        [
+          794.43,
+          274.27
+        ],
+        [
+          745.94,
+          254.57
+        ],
+        [
+          727.76,
+          237.91
+        ],
+        [
+          683.81,
+          260.64
+        ],
+        [
+          691.39,
+          306.1
+        ],
+        [
+          714.12,
+          324.28
+        ],
+        [
+          739.88,
+          343.98
+        ],
+        [
+          765.64,
+          347.01
+        ]
+      ]
+    },
+    {
+      "name": "The window",
+      "id": "9d3a9765-40a7-4811-ad33-a9e2db8dd751",
+      "category": "The window",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          324.68,
+          4.55
+        ],
+        [
+          320.13,
+          437.93
+        ],
+        [
+          6.46,
+          443.99
+        ],
+        [
+          3.43,
+          4.55
+        ]
+      ]
+    },
+    {
+      "name": "up",
+      "id": "833cea09-9f6b-4a90-8ad1-1f4bb1f803c1",
+      "category": "The wall",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          958.09,
+          1.52
+        ],
+        [
+          330.74,
+          6.06
+        ],
+        [
+          321.65,
+          443.99
+        ],
+        [
+          9.49,
+          445.51
+        ],
+        [
+          3.43,
+          484.9
+        ],
+        [
+          692.9,
+          469.75
+        ],
+        [
+          705.03,
+          422.78
+        ],
+        [
+          762.61,
+          353.07
+        ],
+        [
+          741.39,
+          350.04
+        ],
+        [
+          688.36,
+          312.16
+        ],
+        [
+          679.27,
+          259.12
+        ],
+        [
+          717.15,
+          237.91
+        ],
+        [
+          729.27,
+          234.88
+        ],
+        [
+          745.94,
+          253.06
+        ],
+        [
+          794.43,
+          268.21
+        ],
+        [
+          811.1,
+          312.16
+        ],
+        [
+          877.77,
+          336.4
+        ],
+        [
+          939.9,
+          427.32
+        ],
+        [
+          920.2,
+          468.24
+        ],
+        [
+          959.6,
+          525.82
+        ]
+      ]
+    },
+    {
+      "name": "down",
+      "id": "2765379e-f053-4ac0-9ae9-528480a42d41",
+      "category": "The wall",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          4.95,
+          489.45
+        ],
+        [
+          691.39,
+          474.3
+        ],
+        [
+          694.42,
+          521.27
+        ],
+        [
+          736.85,
+          565.22
+        ],
+        [
+          756.55,
+          565.22
+        ],
+        [
+          765.64,
+          553.09
+        ],
+        [
+          788.37,
+          547.03
+        ],
+        [
+          938.39,
+          607.65
+        ],
+        [
+          955.05,
+          647.04
+        ],
+        [
+          956.57,
+          787.97
+        ],
+        [
+          3.43,
+          787.97
+        ]
+      ]
+    }
+  ]
+}

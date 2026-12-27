@@ -1,0 +1,871 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "ed3f5b66-c5fb-4d70-8104-d2342f7e3d25",
+  "stimulus": {
+    "stimulus_id": "3",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-27T05:03:26+00:00",
+    "modified_at": "2026-10-27T07:26:19+00:00",
+    "annotator": "",
+    "revision": 93
+  },
+  "image": {
+    "file": "3.jpg",
+    "width": 751,
+    "height": 1080,
+    "id": "8242a8f9-f0d3-5edd-b02c-4c36b909b605",
+    "sha256": "8d0440a4d614ef9fc134e44066d19950a52855e8b880dc91025c78c61f3527b3"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "horizontal up",
+      "id": "a1351edf-ddca-4100-83d5-393594f2dbe6",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          43.43,
+          93.1
+        ],
+        [
+          289.64,
+          91.03
+        ],
+        [
+          289.64,
+          130.34
+        ],
+        [
+          43.43,
+          128.28
+        ]
+      ]
+    },
+    {
+      "name": "diagonal up",
+      "id": "f71ad660-6e78-411d-91be-4b815faa0823",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          297.91,
+          95.17
+        ],
+        [
+          368.26,
+          97.24
+        ],
+        [
+          399.29,
+          132.41
+        ],
+        [
+          399.29,
+          180.0
+        ],
+        [
+          337.22,
+          182.07
+        ],
+        [
+          299.98,
+          138.62
+        ]
+      ]
+    },
+    {
+      "name": "horizontal down",
+      "id": "e4341522-a228-46a6-a2ef-21818e48821d",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          45.5,
+          974.48
+        ],
+        [
+          550.33,
+          974.48
+        ],
+        [
+          554.47,
+          1048.97
+        ],
+        [
+          43.43,
+          1044.83
+        ]
+      ]
+    },
+    {
+      "name": "diagonal down",
+      "id": "c9984a56-889b-4ee4-b30b-6c4be36b517c",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          45.5,
+          906.21
+        ],
+        [
+          119.98,
+          906.21
+        ],
+        [
+          157.22,
+          947.59
+        ],
+        [
+          157.22,
+          968.28
+        ],
+        [
+          86.88,
+          970.34
+        ]
+      ]
+    },
+    {
+      "name": "diagonal middle",
+      "id": "d47a0ea5-db83-491e-bf79-b67b7d08962f",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          173.78,
+          655.86
+        ],
+        [
+          229.64,
+          606.21
+        ],
+        [
+          285.5,
+          608.28
+        ],
+        [
+          285.5,
+          628.97
+        ],
+        [
+          225.5,
+          682.76
+        ],
+        [
+          171.71,
+          684.83
+        ]
+      ]
+    },
+    {
+      "name": "up1",
+      "id": "2d115c88-7cd5-4eb5-bcc3-3b4557dbbdae",
+      "category": "Inscription",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          97.22,
+          136.55
+        ],
+        [
+          239.98,
+          134.48
+        ],
+        [
+          239.98,
+          180.0
+        ],
+        [
+          95.16,
+          180.0
+        ]
+      ]
+    },
+    {
+      "name": "up2",
+      "id": "da600c82-ba2a-4c94-9559-720df1c54386",
+      "category": "Inscription",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          407.57,
+          138.62
+        ],
+        [
+          405.5,
+          175.86
+        ],
+        [
+          525.5,
+          173.79
+        ],
+        [
+          579.29,
+          144.83
+        ],
+        [
+          581.36,
+          111.72
+        ],
+        [
+          525.5,
+          144.83
+        ]
+      ]
+    },
+    {
+      "name": "middle",
+      "id": "c24a0fba-6f3a-4f0d-a536-90c22552239c",
+      "category": "Inscription",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          295.84,
+          678.62
+        ],
+        [
+          291.71,
+          533.79
+        ],
+        [
+          529.64,
+          531.72
+        ],
+        [
+          523.43,
+          688.97
+        ],
+        [
+          494.47,
+          688.97
+        ],
+        [
+          492.4,
+          575.17
+        ],
+        [
+          324.81,
+          573.1
+        ],
+        [
+          322.74,
+          686.9
+        ]
+      ]
+    },
+    {
+      "name": "down",
+      "id": "0eaf19d7-d4c8-42a0-9b8b-32d45ad48aad",
+      "category": "Inscription",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          374.47,
+          860.69
+        ],
+        [
+          374.47,
+          829.66
+        ],
+        [
+          440.67,
+          829.66
+        ],
+        [
+          438.6,
+          854.48
+        ],
+        [
+          440.67,
+          868.97
+        ]
+      ]
+    },
+    {
+      "name": "up",
+      "id": "a4c8b277-e8e8-415f-83d9-ce4af1a45f2d",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          355.84,
+          95.17
+        ],
+        [
+          608.26,
+          101.38
+        ],
+        [
+          610.33,
+          16.55
+        ],
+        [
+          403.43,
+          0.0
+        ],
+        [
+          364.12,
+          28.97
+        ]
+      ]
+    },
+    {
+      "name": "right",
+      "id": "009db9d2-bb32-4380-95ae-38a2757d5efe",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          589.64,
+          111.72
+        ],
+        [
+          684.81,
+          115.86
+        ],
+        [
+          703.43,
+          337.24
+        ],
+        [
+          699.29,
+          496.55
+        ],
+        [
+          639.29,
+          589.66
+        ],
+        [
+          602.05,
+          502.76
+        ],
+        [
+          599.98,
+          283.45
+        ],
+        [
+          599.98,
+          177.93
+        ],
+        [
+          589.64,
+          153.1
+        ]
+      ]
+    },
+    {
+      "name": "down-right",
+      "id": "dfa00413-4473-40dd-9acf-b43867407d8a",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          635.16,
+          978.62
+        ],
+        [
+          564.81,
+          976.55
+        ],
+        [
+          562.74,
+          1042.76
+        ],
+        [
+          633.09,
+          1044.83
+        ]
+      ]
+    },
+    {
+      "name": "red",
+      "id": "f9df091d-df76-435b-a431-a8659cba6dd6",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          593.78,
+          469.66
+        ],
+        [
+          515.16,
+          459.31
+        ],
+        [
+          479.98,
+          399.31
+        ],
+        [
+          440.67,
+          339.31
+        ],
+        [
+          504.81,
+          320.69
+        ],
+        [
+          542.05,
+          366.21
+        ],
+        [
+          571.02,
+          403.45
+        ]
+      ]
+    },
+    {
+      "name": "green",
+      "id": "1425ba86-4508-417c-8c1f-2779ae700ff5",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          457.22,
+          463.45
+        ],
+        [
+          364.12,
+          448.97
+        ],
+        [
+          362.05,
+          386.9
+        ],
+        [
+          391.02,
+          333.1
+        ],
+        [
+          382.74,
+          295.86
+        ],
+        [
+          337.22,
+          250.34
+        ],
+        [
+          393.09,
+          277.24
+        ],
+        [
+          409.64,
+          262.76
+        ],
+        [
+          434.47,
+          231.72
+        ],
+        [
+          455.16,
+          256.55
+        ],
+        [
+          446.88,
+          287.59
+        ],
+        [
+          446.88,
+          312.41
+        ],
+        [
+          451.02,
+          331.03
+        ],
+        [
+          451.02,
+          362.07
+        ],
+        [
+          492.4,
+          391.03
+        ],
+        [
+          477.91,
+          436.55
+        ]
+      ]
+    },
+    {
+      "name": "she",
+      "id": "7b06b73d-5be3-4371-9de2-815b6578bf74",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          515.16,
+          368.28
+        ],
+        [
+          496.53,
+          376.55
+        ],
+        [
+          482.05,
+          366.21
+        ],
+        [
+          482.05,
+          335.17
+        ],
+        [
+          504.81,
+          324.83
+        ]
+      ]
+    },
+    {
+      "name": "he",
+      "id": "95a27378-6018-4a09-817a-cec487225db9",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          432.4,
+          308.28
+        ],
+        [
+          401.36,
+          302.07
+        ],
+        [
+          401.36,
+          268.97
+        ],
+        [
+          432.4,
+          240.0
+        ],
+        [
+          455.16,
+          262.76
+        ],
+        [
+          451.02,
+          289.66
+        ]
+      ]
+    },
+    {
+      "name": "The staircase",
+      "id": "c02be438-1dac-4f95-b768-ca48fe696414",
+      "category": "The staircase",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          124.12,
+          368.28
+        ],
+        [
+          74.47,
+          407.59
+        ],
+        [
+          72.4,
+          546.21
+        ],
+        [
+          155.16,
+          666.21
+        ],
+        [
+          76.53,
+          736.55
+        ],
+        [
+          134.47,
+          864.83
+        ],
+        [
+          206.88,
+          868.97
+        ],
+        [
+          244.12,
+          829.66
+        ],
+        [
+          215.16,
+          738.62
+        ],
+        [
+          248.26,
+          701.38
+        ],
+        [
+          277.22,
+          664.14
+        ],
+        [
+          260.67,
+          579.31
+        ],
+        [
+          194.47,
+          558.62
+        ],
+        [
+          134.47,
+          500.69
+        ]
+      ]
+    },
+    {
+      "name": "The floor1",
+      "id": "7b61a60c-d432-4a6b-b214-9a8e065bba57",
+      "category": "The floor",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          618.6,
+          757.24
+        ],
+        [
+          250.33,
+          782.07
+        ],
+        [
+          196.53,
+          966.21
+        ],
+        [
+          620.67,
+          976.55
+        ]
+      ]
+    },
+    {
+      "name": "The  middle floor",
+      "id": "a02eed1a-cc3d-450a-b077-3c0fa451f078",
+      "category": "The floor",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          614.47,
+          740.69
+        ],
+        [
+          618.6,
+          517.24
+        ],
+        [
+          194.47,
+          540.0
+        ],
+        [
+          254.47,
+          575.17
+        ],
+        [
+          279.29,
+          664.14
+        ],
+        [
+          229.64,
+          726.21
+        ],
+        [
+          244.12,
+          775.86
+        ]
+      ]
+    },
+    {
+      "name": "The  top floor",
+      "id": "e79472d3-07cf-4c2c-8b35-f423814fd51b",
+      "category": "The floor",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          331.02,
+          252.41
+        ],
+        [
+          372.4,
+          527.59
+        ],
+        [
+          169.64,
+          527.59
+        ],
+        [
+          128.26,
+          475.86
+        ],
+        [
+          124.12,
+          372.41
+        ],
+        [
+          72.4,
+          397.24
+        ],
+        [
+          41.36,
+          295.86
+        ],
+        [
+          53.78,
+          194.48
+        ],
+        [
+          310.33,
+          188.28
+        ]
+      ]
+    }
+  ]
+}

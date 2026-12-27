@@ -1,0 +1,914 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "ed3f5b66-c5fb-4d70-8104-d2342f7e3d25",
+  "stimulus": {
+    "stimulus_id": "10",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-27T05:03:25+00:00",
+    "modified_at": "2026-10-27T12:16:21+00:00",
+    "annotator": "",
+    "revision": 45
+  },
+  "image": {
+    "file": "10.jpg",
+    "width": 774,
+    "height": 1080,
+    "id": "97255885-8b24-5609-9348-f50132d98b5d",
+    "sha256": "91b791515c6cd986fb25f5d9c68acf958049ee364cf7c8a32004da80050b17c8"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "horse",
+      "id": "3dbec9aa-236b-4826-9449-3cee66d52057",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          592.86,
+          780.0
+        ],
+        [
+          659.07,
+          761.38
+        ],
+        [
+          671.48,
+          726.21
+        ],
+        [
+          648.72,
+          676.55
+        ],
+        [
+          619.76,
+          647.59
+        ],
+        [
+          588.72,
+          624.83
+        ],
+        [
+          545.28,
+          633.1
+        ],
+        [
+          526.66,
+          602.07
+        ],
+        [
+          512.17,
+          544.14
+        ],
+        [
+          508.03,
+          504.83
+        ],
+        [
+          516.31,
+          490.34
+        ],
+        [
+          503.9,
+          420.0
+        ],
+        [
+          419.07,
+          529.66
+        ],
+        [
+          437.69,
+          585.52
+        ],
+        [
+          466.66,
+          622.76
+        ],
+        [
+          421.14,
+          624.83
+        ],
+        [
+          357.0,
+          595.86
+        ],
+        [
+          288.72,
+          583.45
+        ],
+        [
+          265.97,
+          529.66
+        ],
+        [
+          187.34,
+          523.45
+        ],
+        [
+          154.24,
+          608.28
+        ],
+        [
+          106.66,
+          639.31
+        ],
+        [
+          65.28,
+          639.31
+        ],
+        [
+          52.86,
+          722.07
+        ],
+        [
+          21.83,
+          744.83
+        ],
+        [
+          21.83,
+          744.83
+        ],
+        [
+          75.62,
+          761.38
+        ],
+        [
+          100.45,
+          742.76
+        ],
+        [
+          112.86,
+          711.72
+        ],
+        [
+          129.41,
+          767.59
+        ],
+        [
+          88.03,
+          780.0
+        ],
+        [
+          73.55,
+          846.21
+        ],
+        [
+          30.1,
+          877.24
+        ],
+        [
+          25.97,
+          900.0
+        ],
+        [
+          92.17,
+          900.0
+        ],
+        [
+          117.0,
+          868.97
+        ],
+        [
+          123.21,
+          817.24
+        ],
+        [
+          179.07,
+          806.9
+        ],
+        [
+          170.79,
+          831.72
+        ],
+        [
+          265.97,
+          891.72
+        ],
+        [
+          276.31,
+          924.83
+        ],
+        [
+          286.66,
+          858.62
+        ],
+        [
+          230.79,
+          821.38
+        ],
+        [
+          253.55,
+          775.86
+        ],
+        [
+          381.83,
+          786.21
+        ],
+        [
+          532.86,
+          751.03
+        ],
+        [
+          559.76,
+          720.0
+        ]
+      ]
+    },
+    {
+      "name": "center-body",
+      "id": "87c455f6-d19f-4662-95c5-57037e854882",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          499.76,
+          422.07
+        ],
+        [
+          547.34,
+          349.66
+        ],
+        [
+          576.31,
+          291.72
+        ],
+        [
+          541.14,
+          291.72
+        ],
+        [
+          514.24,
+          316.55
+        ],
+        [
+          474.93,
+          362.07
+        ],
+        [
+          433.55,
+          368.28
+        ],
+        [
+          431.48,
+          343.45
+        ],
+        [
+          454.24,
+          322.76
+        ],
+        [
+          437.69,
+          287.59
+        ],
+        [
+          404.59,
+          304.14
+        ],
+        [
+          375.62,
+          287.59
+        ],
+        [
+          299.07,
+          380.69
+        ],
+        [
+          303.21,
+          475.86
+        ],
+        [
+          272.17,
+          527.59
+        ],
+        [
+          290.79,
+          585.52
+        ],
+        [
+          352.86,
+          593.79
+        ],
+        [
+          417.0,
+          628.97
+        ],
+        [
+          466.66,
+          622.76
+        ],
+        [
+          419.07,
+          531.72
+        ]
+      ]
+    },
+    {
+      "name": "1",
+      "id": "000c2f1d-6ccd-4f61-9b57-e018dbba6c6e",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          365.28,
+          914.48
+        ],
+        [
+          373.55,
+          887.59
+        ],
+        [
+          354.93,
+          860.69
+        ],
+        [
+          301.14,
+          862.76
+        ],
+        [
+          290.79,
+          908.28
+        ],
+        [
+          313.55,
+          926.9
+        ]
+      ]
+    },
+    {
+      "name": "2",
+      "id": "a00de8d6-06ed-4273-a26d-90509284b858",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          412.86,
+          852.41
+        ],
+        [
+          404.59,
+          815.17
+        ],
+        [
+          443.9,
+          780.0
+        ],
+        [
+          483.21,
+          786.21
+        ],
+        [
+          487.34,
+          842.07
+        ],
+        [
+          448.03,
+          850.34
+        ]
+      ]
+    },
+    {
+      "name": "3",
+      "id": "f3ff49c9-6a5e-4a17-b19e-e7f673840bb1",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          669.41,
+          786.21
+        ],
+        [
+          683.9,
+          748.97
+        ],
+        [
+          733.55,
+          717.93
+        ],
+        [
+          733.55,
+          773.79
+        ],
+        [
+          704.59,
+          800.69
+        ]
+      ]
+    },
+    {
+      "name": "4",
+      "id": "a3070211-acb9-4209-a18e-777c738a65b7",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          690.1,
+          581.38
+        ],
+        [
+          661.14,
+          564.83
+        ],
+        [
+          669.41,
+          500.69
+        ],
+        [
+          717.0,
+          496.55
+        ],
+        [
+          739.76,
+          546.21
+        ]
+      ]
+    },
+    {
+      "name": "5",
+      "id": "b9506a7e-cdc4-4248-a9df-12951e8edc56",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          590.79,
+          546.21
+        ],
+        [
+          563.9,
+          529.66
+        ],
+        [
+          574.24,
+          475.86
+        ],
+        [
+          609.41,
+          473.79
+        ],
+        [
+          615.62,
+          508.97
+        ]
+      ]
+    },
+    {
+      "name": "6",
+      "id": "34a4cf0a-7192-4cc6-917c-8de813222525",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          617.69,
+          453.1
+        ],
+        [
+          568.03,
+          403.45
+        ],
+        [
+          568.03,
+          364.14
+        ],
+        [
+          605.28,
+          343.45
+        ],
+        [
+          638.38,
+          362.07
+        ],
+        [
+          648.72,
+          393.1
+        ]
+      ]
+    },
+    {
+      "name": "7",
+      "id": "60207194-a454-49dd-9d05-b22c7b6a2c02",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          752.17,
+          341.38
+        ],
+        [
+          706.66,
+          333.1
+        ],
+        [
+          700.45,
+          300.0
+        ],
+        [
+          712.86,
+          264.83
+        ],
+        [
+          748.03,
+          264.83
+        ],
+        [
+          764.59,
+          279.31
+        ],
+        [
+          762.52,
+          308.28
+        ]
+      ]
+    },
+    {
+      "name": "8",
+      "id": "f785776e-5998-46d8-835b-4466589eac4e",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          679.76,
+          258.62
+        ],
+        [
+          642.52,
+          240.0
+        ],
+        [
+          650.79,
+          184.14
+        ],
+        [
+          681.83,
+          182.07
+        ],
+        [
+          700.45,
+          200.69
+        ]
+      ]
+    },
+    {
+      "name": "9",
+      "id": "3f9d4993-6ecb-4645-b797-84b2fe9743c2",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          737.69,
+          103.45
+        ],
+        [
+          700.45,
+          66.21
+        ],
+        [
+          723.21,
+          26.9
+        ],
+        [
+          770.79,
+          39.31
+        ],
+        [
+          762.52,
+          82.76
+        ]
+      ]
+    },
+    {
+      "name": "10",
+      "id": "e38431df-f68e-46b1-810f-e9667153284a",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          133.55,
+          80.69
+        ],
+        [
+          135.62,
+          41.38
+        ],
+        [
+          185.28,
+          20.69
+        ],
+        [
+          197.69,
+          70.34
+        ],
+        [
+          172.86,
+          86.9
+        ]
+      ]
+    },
+    {
+      "name": "11",
+      "id": "36179191-1e1a-4f4f-a7b7-56cffa44969b",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          90.1,
+          268.97
+        ],
+        [
+          83.9,
+          316.55
+        ],
+        [
+          102.52,
+          345.52
+        ],
+        [
+          141.83,
+          341.38
+        ],
+        [
+          152.17,
+          312.41
+        ],
+        [
+          135.62,
+          277.24
+        ]
+      ]
+    },
+    {
+      "name": "12",
+      "id": "f9693473-3a04-475f-aaa9-56386e4cc01e",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          46.66,
+          401.38
+        ],
+        [
+          32.17,
+          455.17
+        ],
+        [
+          52.86,
+          486.21
+        ],
+        [
+          94.24,
+          475.86
+        ],
+        [
+          104.59,
+          446.9
+        ],
+        [
+          92.17,
+          415.86
+        ]
+      ]
+    },
+    {
+      "name": "13",
+      "id": "c8ad6413-5815-4bdb-8aec-377c6cceee4a",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          42.52,
+          935.17
+        ],
+        [
+          21.83,
+          976.55
+        ],
+        [
+          57.0,
+          1015.86
+        ],
+        [
+          104.59,
+          995.17
+        ],
+        [
+          85.97,
+          953.79
+        ]
+      ]
+    },
+    {
+      "name": "14",
+      "id": "49ac79cd-973d-4dbb-bc5b-dd8256eb8d0c",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          224.59,
+          258.62
+        ],
+        [
+          189.41,
+          231.72
+        ],
+        [
+          203.9,
+          182.07
+        ],
+        [
+          237.0,
+          190.34
+        ],
+        [
+          245.28,
+          206.9
+        ],
+        [
+          245.28,
+          231.72
+        ]
+      ]
+    },
+    {
+      "name": "The sky",
+      "id": "c23193b4-28c4-4420-9f27-9667dc7c501f",
+      "category": "The sky",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          334.24,
+          295.86
+        ],
+        [
+          276.31,
+          235.86
+        ],
+        [
+          276.31,
+          163.45
+        ],
+        [
+          319.76,
+          76.55
+        ],
+        [
+          402.52,
+          4.14
+        ],
+        [
+          537.0,
+          122.07
+        ],
+        [
+          551.48,
+          211.03
+        ],
+        [
+          539.07,
+          264.83
+        ],
+        [
+          522.52,
+          308.28
+        ],
+        [
+          460.45,
+          328.97
+        ],
+        [
+          439.76,
+          285.52
+        ]
+      ]
+    }
+  ]
+}

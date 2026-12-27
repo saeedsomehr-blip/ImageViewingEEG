@@ -1,0 +1,14 @@
+# Only source, documentation and fixed study inputs belong in this repository.
+*
+!*/
+!/.gitignore
+!/*.md
+!*.py
+!/requirements*.txt
+__pycache__/
+.venv/
+.pytest_cache/
+recordings/
+data/
+!/AOI*/aois/*.json
+!/analysis/aoi_image_crosswalk.csv

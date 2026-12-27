@@ -1,0 +1,765 @@
+{
+  "schema_version": "3.0",
+  "app_version": "4.2.0",
+  "project_id": "ed3f5b66-c5fb-4d70-8104-d2342f7e3d25",
+  "stimulus": {
+    "stimulus_id": "5",
+    "review_status": "Draft",
+    "tags": [],
+    "custom_fields": {},
+    "no_aoi_reason": ""
+  },
+  "annotation": {
+    "source": "manual",
+    "initial_review_recommended": false,
+    "created_at": "2026-10-27T05:03:27+00:00",
+    "modified_at": "2026-10-27T09:02:29+00:00",
+    "annotator": "",
+    "revision": 66
+  },
+  "image": {
+    "file": "5.jpg",
+    "width": 843,
+    "height": 1080,
+    "id": "2e77f998-1659-5975-88a2-c49e37cd0931",
+    "sha256": "de766dad98a48acbdd054f909a9178ca55eebb50f09511a33edae90262950ea4"
+  },
+  "coordinate_system": {
+    "origin": "top-left",
+    "units": "image_pixels",
+    "x_direction": "right",
+    "y_direction": "down"
+  },
+  "aois": [
+    {
+      "name": "up",
+      "id": "c5a9e2f5-2550-4b1e-87c2-a0c092c9c047",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          116.33,
+          99.31
+        ],
+        [
+          424.6,
+          99.31
+        ],
+        [
+          424.6,
+          132.41
+        ],
+        [
+          223.91,
+          138.62
+        ],
+        [
+          223.91,
+          161.38
+        ],
+        [
+          118.4,
+          161.38
+        ]
+      ]
+    },
+    {
+      "name": "down",
+      "id": "2063b84e-4340-4a5d-966d-526b6658c8c1",
+      "category": "Text",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          308.74,
+          972.41
+        ],
+        [
+          317.02,
+          1005.52
+        ],
+        [
+          530.12,
+          1009.66
+        ],
+        [
+          532.19,
+          980.69
+        ]
+      ]
+    },
+    {
+      "name": "The human body",
+      "id": "797ceef5-35b0-4dc9-a5bc-15d10a6fa9ff",
+      "category": "The human body",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          590.12,
+          492.41
+        ],
+        [
+          565.29,
+          496.55
+        ],
+        [
+          554.95,
+          513.1
+        ],
+        [
+          567.36,
+          537.93
+        ],
+        [
+          581.84,
+          548.28
+        ],
+        [
+          585.98,
+          573.1
+        ],
+        [
+          579.78,
+          597.93
+        ],
+        [
+          573.57,
+          622.76
+        ],
+        [
+          579.78,
+          651.72
+        ],
+        [
+          654.26,
+          655.86
+        ],
+        [
+          662.53,
+          620.69
+        ],
+        [
+          656.33,
+          589.66
+        ],
+        [
+          648.05,
+          540.0
+        ],
+        [
+          625.29,
+          513.1
+        ]
+      ]
+    },
+    {
+      "name": "The human face",
+      "id": "4717db6f-9247-4d04-a3e4-f2cd2a751400",
+      "category": "The human face",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          583.91,
+          550.34
+        ],
+        [
+          627.36,
+          523.45
+        ],
+        [
+          598.4,
+          490.34
+        ],
+        [
+          559.09,
+          496.55
+        ],
+        [
+          557.02,
+          517.24
+        ]
+      ]
+    },
+    {
+      "name": "out up",
+      "id": "b0bf1873-0842-424d-b828-ddf85763227d",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          734.95,
+          97.24
+        ],
+        [
+          577.71,
+          93.1
+        ],
+        [
+          614.95,
+          66.21
+        ],
+        [
+          631.5,
+          37.24
+        ],
+        [
+          660.47,
+          10.34
+        ],
+        [
+          674.95,
+          2.07
+        ],
+        [
+          695.64,
+          18.62
+        ],
+        [
+          720.47,
+          24.83
+        ],
+        [
+          730.81,
+          55.86
+        ]
+      ]
+    },
+    {
+      "name": "out left",
+      "id": "76ecfc3e-d054-4b46-8453-e81cb33a3397",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          105.98,
+          688.97
+        ],
+        [
+          105.98,
+          318.62
+        ],
+        [
+          85.29,
+          355.86
+        ],
+        [
+          68.74,
+          430.34
+        ],
+        [
+          50.12,
+          463.45
+        ],
+        [
+          27.36,
+          490.34
+        ],
+        [
+          21.16,
+          525.52
+        ],
+        [
+          23.22,
+          571.03
+        ],
+        [
+          35.64,
+          612.41
+        ],
+        [
+          45.98,
+          657.93
+        ],
+        [
+          79.09,
+          676.55
+        ]
+      ]
+    },
+    {
+      "name": "out left_2",
+      "id": "8e3e4c89-3d15-404e-963b-cbc32e8bf572",
+      "category": "Out of border",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 588.05,
+      "y": 887.59,
+      "width": 124.14,
+      "height": 103.45
+    },
+    {
+      "name": "1",
+      "id": "98e926f4-fbd0-45b1-b586-37f6082082a7",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 389.43,
+      "y": 877.24,
+      "width": 124.14,
+      "height": 78.62
+    },
+    {
+      "name": "2",
+      "id": "42eaa995-bf52-47b4-9063-26d6505a603d",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 465.98,
+      "y": 765.52,
+      "width": 109.66,
+      "height": 68.28
+    },
+    {
+      "name": "3",
+      "id": "ba66374d-c991-4258-b5ce-9c775bd1b977",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 583.91,
+      "y": 736.55,
+      "width": 124.14,
+      "height": 113.79
+    },
+    {
+      "name": "4",
+      "id": "6ccd4f90-6b0d-401a-9f7f-e1d45c5ed2b5",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 478.4,
+      "y": 587.59,
+      "width": 113.79,
+      "height": 82.76
+    },
+    {
+      "name": "5",
+      "id": "0213391e-c4aa-4e49-ba7f-d6a49d6ca88c",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 323.22,
+      "y": 699.31,
+      "width": 138.62,
+      "height": 101.38
+    },
+    {
+      "name": "6",
+      "id": "6671faf9-6099-44ab-911c-d122efdd3053",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 290.12,
+      "y": 883.45,
+      "width": 78.62,
+      "height": 99.31
+    },
+    {
+      "name": "7",
+      "id": "b4567a4b-deb3-4ae3-a8e1-7a7a7cd169f2",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 670.81,
+      "y": 626.9,
+      "width": 60.0,
+      "height": 62.07
+    },
+    {
+      "name": "8",
+      "id": "4568d67b-12f9-45ba-b538-c5db7f39bb98",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 389.43,
+      "y": 471.72,
+      "width": 57.93,
+      "height": 91.03
+    },
+    {
+      "name": "9",
+      "id": "964fabf9-6170-4e32-86f2-ff6f96d021a9",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 244.6,
+      "y": 480.0,
+      "width": 115.86,
+      "height": 88.97
+    },
+    {
+      "name": "10",
+      "id": "45c8d75f-cb68-494f-a269-39b29aae8cc1",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 457.71,
+      "y": 293.79,
+      "width": 103.45,
+      "height": 88.97
+    },
+    {
+      "name": "11",
+      "id": "13a79444-e046-4c6c-9c37-4647576d40b7",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 343.91,
+      "y": 366.21,
+      "width": 78.62,
+      "height": 68.28
+    },
+    {
+      "name": "12",
+      "id": "f9c1e5a7-3ae0-462c-9f3d-f94fd93d417f",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 155.64,
+      "y": 289.66,
+      "width": 80.69,
+      "height": 151.03
+    },
+    {
+      "name": "13",
+      "id": "9c175ba5-6b68-4aba-9171-61137a42ed6a",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 157.71,
+      "y": 457.24,
+      "width": 60.0,
+      "height": 66.21
+    },
+    {
+      "name": "14",
+      "id": "7e5e4157-f646-44a5-a7a8-a8cc0090eda5",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 199.09,
+      "y": 730.34,
+      "width": 78.62,
+      "height": 60.0
+    },
+    {
+      "name": "15",
+      "id": "61ad2f56-8e23-4ac3-b4cd-0964924fd7a3",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 120.47,
+      "y": 753.1,
+      "width": 62.07,
+      "height": 107.59
+    },
+    {
+      "name": "16",
+      "id": "b1b16656-3215-4cf7-8899-12b1952e4104",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 203.22,
+      "y": 823.45,
+      "width": 99.31,
+      "height": 72.41
+    },
+    {
+      "name": "17",
+      "id": "b3929430-78f9-406f-8aa0-3ae6a3d26d1b",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 602.53,
+      "y": 155.17,
+      "width": 70.34,
+      "height": 97.24
+    },
+    {
+      "name": "18",
+      "id": "b5c44dfb-7bc9-4807-8889-9ac691c4a63f",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 679.09,
+      "y": 208.97,
+      "width": 53.79,
+      "height": 101.38
+    },
+    {
+      "name": "19",
+      "id": "70dfd8d2-d826-485c-864f-e722b8df5998",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 124.6,
+      "y": 186.21,
+      "width": 37.24,
+      "height": 95.17
+    },
+    {
+      "name": "20- lion",
+      "id": "706b1c99-f144-4b9d-8dd4-a5ce8c1043b4",
+      "category": "Animal",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "rectangle",
+      "x": 331.5,
+      "y": 568.97,
+      "width": 86.9,
+      "height": 124.14
+    },
+    {
+      "name": "The sky",
+      "id": "c266c99c-6821-422e-949a-5a4059843a51",
+      "category": "The sky",
+      "tags": [],
+      "parent": "",
+      "priority": 0,
+      "custom_fields": {},
+      "locked": false,
+      "visible": true,
+      "editor_hidden": false,
+      "shape": "polygon",
+      "points": [
+        [
+          734.95,
+          109.66
+        ],
+        [
+          428.74,
+          111.72
+        ],
+        [
+          428.74,
+          138.62
+        ],
+        [
+          236.33,
+          144.83
+        ],
+        [
+          217.71,
+          171.72
+        ],
+        [
+          157.71,
+          161.38
+        ],
+        [
+          165.98,
+          213.1
+        ],
+        [
+          269.43,
+          211.03
+        ],
+        [
+          362.53,
+          192.41
+        ],
+        [
+          410.12,
+          204.83
+        ],
+        [
+          366.67,
+          260.69
+        ],
+        [
+          354.26,
+          289.66
+        ],
+        [
+          401.84,
+          295.86
+        ],
+        [
+          451.5,
+          237.93
+        ],
+        [
+          457.71,
+          177.93
+        ],
+        [
+          581.84,
+          138.62
+        ],
+        [
+          639.78,
+          138.62
+        ],
+        [
+          730.81,
+          182.07
+        ]
+      ]
+    }
+  ]
+}
